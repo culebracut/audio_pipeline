@@ -1,0 +1,11 @@
+.venv/
+.vscode/
+__pycache__/
+*.wav
+*.mp3
+
+# Ignore the actual model weight folders to save space
+Qwen3-ASR/
+Qwen3-TTS/
+qwen3_tts_test_voice_clone_output_wav/
+
