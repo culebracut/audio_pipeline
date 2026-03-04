@@ -9,7 +9,7 @@ Microphone  ──►  Qwen3-ASR-0.6B  ──►  Qwen3-0.6B LLM  ──►  Qwe
 
 ---
 
-## Models
+## Models.
 
 | Stage | Model | Size | Downloaded from |
 |-------|-------|------|-----------------|
